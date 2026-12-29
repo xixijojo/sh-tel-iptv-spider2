@@ -1,7 +1,7 @@
 name: Build Static Binaries & Release
 
 on:
-  workflow_dispatch: 
+  workflow_dispatch:
 
 permissions:
   contents: write
