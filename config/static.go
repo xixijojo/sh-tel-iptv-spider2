@@ -15,6 +15,7 @@ type Static struct {
 	Rtp2HttpdAddr   string            `mapstructure:"rtp2httpd_addr" json:"rtp2httpd_addr" yaml:"rtp2httpd_addr"`
 	FccAddr         string            `mapstructure:"fcc_addr" json:"fcc_addr" yaml:"fcc_addr"`
 	EnableCatchup   bool              `mapstructure:"enable_catchup" json:"enable_catchup" yaml:"enable_catchup"`
+	r2hseekoffset   string            `mapstructure:"r2h_seek_offset" json:"r2h_seek_offset" yaml:"r2h_seek_offset"`
 	EpgDays         int               `mapstructure:"epg_days" json:"epg_days" yaml:"epg_days"`
 	IncludeAll      bool              `mapstructure:"include_all" json:"include_all" yaml:"include_all"`
 	SkipCharge      bool              `mapstructure:"skip_charge" json:"skip_charge" yaml:"skip_charge"`
