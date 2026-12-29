@@ -25,6 +25,7 @@ static:
   rtp2httpd_addr: '192.168.1.1:5140'               # rtp2httpd 地址（留空输出原始组播/rtsp 地址）
   fcc_addr: '124.75.25.213:7777'                   # 兜底 FCC 地址（优先自动使用频道自带 ChannelFCCIP:ChannelFCCPort）
   enable_catchup: true                             # 自动注入 catchup-source 与 catchup-days 回放属性
+  r2h_seek_offset: 28800
   epg_days: 7                                      # epg.xml / epg.xml.gz 保留回看天数（1-7）
   include_all: false                               # true 时包含购物频道
   skip_charge: false                               # true 时过滤运营商标记为付费的频道 (isCharge=1)
