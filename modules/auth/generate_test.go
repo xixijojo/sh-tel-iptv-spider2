@@ -83,7 +83,7 @@ func TestExportStaticFilesFeatures(t *testing.T) {
 	for _, mustContain := range []string{
 		`#EXTM3U x-tvg-url="http://192.168.1.1/iptv/epg.xml.gz" url-tvg="http://192.168.1.1/iptv/epg.xml.gz" catchup="default"`,
 		`tvg-chno="1"`,
-		`catchup="default" catchup-days="7" catchup-source="http://192.168.1.1:5140/rtsp/10.2.2.2/ch1.smil?playseek={utc:YmdHMS}-{utcend:YmdHMS}"`,
+		`catchup="default" catchup-days="7" catchup-source="http://192.168.1.1:5140/rtsp/10.2.2.2/ch1.smil?playseek={utc:YmdHMS}-{utcend:YmdHMS}&r2h-seek-offset=28800"`,
 		`tvg-logo="https://iptv.home.rushia.eu.org/logos/CCTV-1.png"`,
 		`,CCTV-1 综合`,
 		`http://192.168.1.1:5140/rtp/233.18.204.1:5140?fcc=10.1.1.1:8027`,
