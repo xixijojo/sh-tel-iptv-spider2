@@ -69,7 +69,7 @@ func (m *Writer) WriteWithCatchupDays(uri, catchupSource string, catchupDays int
 		m.buf.WriteString(fmt.Sprintf(` catchup-source="%s"`, cleanAttr(catchupSource)))
 	}
 	if logo != "" {
-		m.buf.WriteString(fmt.Sprintf(` tvg-logo="%s"`, logo))
+		m.buf.WriteString(fmt.Sprintf(`&r2h-seek-offset=28800 tvg-logo="%s"`, logo))
 	}
 	if group != "" {
 		m.buf.WriteString(fmt.Sprintf(` group-title="%s"`, group))
